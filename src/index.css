@@ -1,0 +1,7 @@
+@import "./styles/globals.css";
+
+/* Hover effect for reaction button - CSS can't be inline */
+.bubble-sent:hover .reaction-btn,
+.bubble-received:hover .reaction-btn {
+  opacity: 1 !important;
+}
